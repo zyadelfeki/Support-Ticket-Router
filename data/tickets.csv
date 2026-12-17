@@ -89,3 +89,186 @@ The offline mode loses my changes.,technical_support
 Drag and drop is broken in the latest version.,technical_support
 The app closes by itself when I rotate the screen.,technical_support
 Voice input is not recognizing anything.,technical_support
+My card was charged but the order shows unpaid.,billing
+Why is there an extra fee on this month's bill?,billing
+I need a copy of the invoice for March.,billing
+"Please stop billing me, I no longer use the service.",billing
+The price on the checkout page differs from my invoice.,billing
+I was charged for the premium plan but I picked basic.,billing
+My refund shows as pending for three weeks now.,billing
+Can I get a receipt that includes my business address?,billing
+A payment of 49 dollars appeared that I did not authorize.,billing
+My subscription renewed even though I turned renewal off.,billing
+The coupon I entered did not reduce the total.,billing
+I upgraded my plan and was charged the full amount instead of the difference.,billing
+Please update the payment method on file to my new card.,billing
+I was double billed after the system error yesterday.,billing
+How much will I be charged if I add two more users?,billing
+My bank says the transaction was declined on your side.,billing
+I would like to pay annually to get the discount.,billing
+The invoice number on my statement is missing.,billing
+I got charged in the wrong currency.,billing
+Can you explain the pro rata amount on my last bill?,billing
+My free trial should still be active but my card was charged.,billing
+Please send me a refund for the unused months.,billing
+I paid the invoice twice by mistake and want one returned.,billing
+Why was I charged a late fee when I paid on time?,billing
+"The billing email goes to an old address, please change it.",billing
+I cancelled within 14 days and still have not been refunded.,billing
+There is a pending charge on my card from your store.,billing
+Do you accept bank transfer for the enterprise plan?,billing
+My receipt shows tax that should not apply to my country.,billing
+I was charged for an add-on I never ordered.,billing
+I need to dispute the last payment on my account statement.,billing
+Can you apply my store credit to the next invoice?,billing
+The gift card balance did not reduce my total at checkout.,billing
+My payment went through but the subscription still says unpaid.,billing
+Please remove the extra charge for the shipping I did not use.,billing
+How do I download the tax invoice for last year?,billing
+My card expired and I want to avoid being charged twice when I update it.,billing
+You charged me the old price even though my plan was locked in.,billing
+Is there a student discount on the monthly price?,billing
+The refund went to the wrong card.,billing
+I see two receipts for the same purchase in my email.,billing
+Please explain what the 12 dollar line item on my bill is.,billing
+My payment is stuck on processing and the money is gone.,billing
+I want to switch to invoice billing instead of card payments.,billing
+The promotional price ended early and I was billed more.,billing
+Can you cancel the pending order and return the payment?,billing
+I received a bill for a plan I downgraded last month.,billing
+Please confirm that my last payment was received.,billing
+I am being charged monthly but I signed up for yearly.,billing
+The currency symbol on my invoice is wrong.,billing
+I need a refund because the service was down all week.,billing
+My account was charged after I deleted my payment method.,billing
+Why did the total change between the cart and the payment page?,billing
+I want to pause my paid plan so I stop being billed.,billing
+The auto payment failed twice and I got a penalty.,billing
+Please send the payment confirmation for my records.,billing
+I need to correct the company name printed on my invoice.,billing
+A duplicate subscription was created and I was billed for both.,billing
+The renewal reminder never arrived and I got charged.,billing
+I would like to know the date of my next payment.,billing
+Can I get a partial refund for the damaged item?,billing
+"I can't get into my account, it says the password is wrong.",account_access
+Please send me a new verification link for my email.,account_access
+My account has been disabled after a security alert.,account_access
+I changed my phone and lost my authentication codes.,account_access
+The one-time passcode never comes to my number.,account_access
+I need help recovering the account tied to my old email.,account_access
+How can I change the password for my profile?,account_access
+I keep seeing a captcha loop when I try to sign in.,account_access
+I would like to close my account permanently.,account_access
+I got a login alert from a country I have never visited.,account_access
+My username is taken and I want to change it.,account_access
+The system keeps asking me to verify my identity again and again.,account_access
+I can't log in on my new laptop but it works on my phone.,account_access
+My profile shows someone else's name.,account_access
+How do I enable two-factor authentication?,account_access
+I did not get an email to confirm my sign up.,account_access
+Please give my colleague admin rights on our workspace.,account_access
+I forgot which email address I registered with.,account_access
+The magic login link says it is invalid.,account_access
+I am locked out after resetting my password.,account_access
+Can you remove my old phone number from my profile?,account_access
+My account was hacked and the password was changed.,account_access
+I need to link my social login to my existing account.,account_access
+Single sign-on does not let me through with my company email.,account_access
+The security question answers are not accepted.,account_access
+How do I log out of all other devices?,account_access
+I want to unsubscribe and delete my profile information.,account_access
+My access to the team folder was removed by mistake.,account_access
+The password rules are too strict and I cannot save a new one.,account_access
+I never received the welcome email with my login details.,account_access
+"Please reset my multi-factor settings, I lost my device.",account_access
+My account says pending approval and nothing happens.,account_access
+I want to change the language and email on my profile settings.,account_access
+The email I use to sign in is no longer valid.,account_access
+I can see my account but cannot edit any of my details.,account_access
+Why am I asked to sign in again every time I open the page?,account_access
+Please verify my account so I can start posting.,account_access
+I need to transfer my account to a new owner.,account_access
+My login keeps failing even after I clear cookies.,account_access
+Can I use a different email to sign in?,account_access
+The reset code expired before I could type it.,account_access
+"I suspect someone is using my account, please secure it.",account_access
+My child's account needs parental consent unlocked.,account_access
+How can I see which devices are signed in to my account?,account_access
+The sign in button gives an unauthorized message.,account_access
+"I need a new invitation, the old link expired.",account_access
+"Please re-enable my account, it was deactivated for inactivity.",account_access
+I can't update my profile picture or my display name.,account_access
+I keep getting a wrong code message for the SMS verification.,account_access
+My team member left and we need to remove their access.,account_access
+I want to see my login history for security reasons.,account_access
+The confirm email button in the message does nothing for my registration.,account_access
+"I am not able to register, it says my username already exists.",account_access
+I lost my recovery codes for two-step login.,account_access
+My account is flagged as suspicious and I cannot sign in.,account_access
+"Please help me recover my account, I no longer have my phone.",account_access
+I need to give my accountant read-only access to my profile.,account_access
+The password manager fills in the wrong login for your site.,account_access
+I would like to merge my work and personal profiles.,account_access
+Why can't I sign in with my fingerprint anymore?,account_access
+I want to change the owner email for our organisation account.,account_access
+The app shows a white screen after the latest update.,technical_support
+Uploading a large file fails at ninety percent.,technical_support
+The page keeps loading forever on my phone.,technical_support
+I receive a server error when I try to save the document.,technical_support
+The notifications arrive hours late.,technical_support
+My exported report is empty when I open it.,technical_support
+The search bar crashes the app when I type quickly.,technical_support
+Pictures appear blurry after I upload them.,technical_support
+The mobile version does not fit my screen.,technical_support
+The video call drops every few minutes.,technical_support
+The app takes a minute to start on my tablet.,technical_support
+I can't scroll in the settings menu.,technical_support
+The download button gives a 404 page.,technical_support
+The software stopped responding while I was editing.,technical_support
+The website looks broken in my browser.,technical_support
+Sync fails with an unknown error message.,technical_support
+The dashboard numbers do not load until I refresh.,technical_support
+The keyboard covers the text box inside the app.,technical_support
+The app uses all my phone storage after a week.,technical_support
+My file is stuck in uploading status.,technical_support
+The map view is blank and shows grey tiles.,technical_support
+The widget on my home screen shows old data.,technical_support
+There is a bug where the cursor jumps while typing.,technical_support
+The calendar integration duplicates every event.,technical_support
+The installer exits with an error code at the end.,technical_support
+Audio is out of sync with the video in the player.,technical_support
+The form refuses to submit and shows no message.,technical_support
+The latest version removed a feature I used daily.,technical_support
+It freezes when I switch between tabs inside the app.,technical_support
+The sound does not play on the mobile app.,technical_support
+My changes are not saved when the connection drops.,technical_support
+The page layout breaks when I zoom in.,technical_support
+The import tool fails on csv files with accents.,technical_support
+Everything is very slow after the update.,technical_support
+The app says no internet but my wifi works fine.,technical_support
+The scanner cannot read the barcode in the app.,technical_support
+The dropdown menu will not open on Safari.,technical_support
+I am getting a blank email when I use the share button.,technical_support
+The bluetooth connection to the device keeps disconnecting.,technical_support
+The progress bar is stuck at zero.,technical_support
+The plugin crashes the whole program on startup.,technical_support
+There is a memory error when I open big projects.,technical_support
+The login page loads but the rest of the site is empty.,technical_support
+Text overlaps on the pricing page in my browser.,technical_support
+The app force closes when I open the camera.,technical_support
+The API rate limit error appears even with a few requests.,technical_support
+The undo button does not work in the editor.,technical_support
+My webhook is not being triggered by events.,technical_support
+The chat messages do not send and show a red icon.,technical_support
+The system tray icon is missing after installation.,technical_support
+The downloaded file is zero bytes.,technical_support
+The page crashes whenever I click the export button.,technical_support
+The color theme resets after each restart.,technical_support
+Autosave failed and I lost an hour of work.,technical_support
+The server responds with a gateway timeout.,technical_support
+The tool tips overlap and cannot be closed.,technical_support
+Voice calls have an echo on my laptop.,technical_support
+The screen flickers when I scroll through the list.,technical_support
+I keep getting a script error in the console.,technical_support
+The app does not support my screen reader properly.,technical_support
+The data table does not sort when I click the header.,technical_support

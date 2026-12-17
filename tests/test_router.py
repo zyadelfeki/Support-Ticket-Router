@@ -4,7 +4,7 @@ from src.router import build_pipeline, evaluate, load_data, predict_ticket, spli
 
 def test_data_balanced():
     df = load_data()
-    assert df["label"].value_counts().min() >= 30
+    assert df["label"].value_counts().min() >= 90
 
 
 def test_split_no_overlap():
@@ -12,10 +12,10 @@ def test_split_no_overlap():
     assert set(x_tr).isdisjoint(set(x_te))
 
 
-def test_model_beats_chance_33pct():
+def test_model_holdout_above_80pct():
     x_tr, x_te, y_tr, y_te = split(load_data())
     pipe = build_pipeline().fit(x_tr, y_tr)
-    assert evaluate(pipe, x_te, y_te)["accuracy"] > 0.5
+    assert evaluate(pipe, x_te, y_te)["accuracy"] > 0.8
 
 
 def test_empty_rejected():

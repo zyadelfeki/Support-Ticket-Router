@@ -27,3 +27,13 @@ def test_oov_rate():
 def test_pipeline_fits():
     p = build_embedding_pipeline(toy_kv()).fit(["charged", "twice", "login", "login now"], ["a", "a", "b", "b"])
     assert p.predict(["login"])[0] == "b"
+
+
+def test_hybrid_union_fits():
+    from sklearn.linear_model import LogisticRegression
+    from sklearn.pipeline import FeatureUnion, Pipeline
+    from src.router import tfidf_features
+    p = Pipeline([("f", FeatureUnion([("t", tfidf_features()), ("e", AverageEmbedder(toy_kv()))])),
+                  ("c", LogisticRegression(max_iter=500))])
+    p.fit(["charged twice", "charged again", "login failed", "login error"], ["a", "a", "b", "b"])
+    assert p.predict(["login"])[0] == "b"

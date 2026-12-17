@@ -6,7 +6,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score, classification_report, confusion_matrix, f1_score
 from sklearn.model_selection import train_test_split
-from sklearn.pipeline import Pipeline
+from sklearn.pipeline import FeatureUnion, Pipeline
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "tickets.csv"
@@ -25,10 +25,17 @@ def split(df, test_size=0.3, seed=42):
                             stratify=df["label"], random_state=seed)
 
 
+def tfidf_features():
+    return FeatureUnion([
+        ("word", TfidfVectorizer(lowercase=True, ngram_range=(1, 2), sublinear_tf=True)),
+        ("char", TfidfVectorizer(lowercase=True, analyzer="char_wb", ngram_range=(2, 5), sublinear_tf=True)),
+    ])
+
+
 def build_pipeline():
     return Pipeline([
-        ("tfidf", TfidfVectorizer(lowercase=True, ngram_range=(1, 2), sublinear_tf=True)),
-        ("clf", LogisticRegression(max_iter=1000)),
+        ("tfidf", tfidf_features()),
+        ("clf", LogisticRegression(C=10, max_iter=1000)),
     ])
 
 
