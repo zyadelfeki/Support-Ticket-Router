@@ -12,7 +12,7 @@ pip install -r requirements.txt
 ## Commands
 ```
 python evaluate.py        # train + held-out evaluation
-pytest -q                 # tests
+python -m pytest -q       # tests
 streamlit run app.py      # web app
 ```
 
