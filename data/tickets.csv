@@ -1,0 +1,91 @@
+text,label
+I was charged twice for my subscription this month.,billing
+Please refund the duplicate payment on my card.,billing
+My invoice shows the wrong amount.,billing
+I canceled my plan but you billed me again.,billing
+There are two identical debits on my bank statement.,billing
+How do I update my credit card details?,billing
+I never received a receipt for my last payment.,billing
+The discount code was not applied at checkout.,billing
+Why did my monthly price go up without notice?,billing
+I want my money back for the annual plan.,billing
+My payment failed but the money left my account.,billing
+Can you send me an invoice with my company VAT number?,billing
+I was charged after my free trial ended.,billing
+The refund you promised has not arrived yet.,billing
+Please change my billing date to the first of the month.,billing
+I see an unknown charge from your company on my statement.,billing
+My card was declined even though it has funds.,billing
+How can I switch from monthly to yearly billing?,billing
+You overcharged me compared to the advertised price.,billing
+I need to downgrade my plan and get a prorated credit.,billing
+The checkout page took my payment but no order was created.,billing
+Can I pay with PayPal instead of a credit card?,billing
+I got billed for a seat I removed last week.,billing
+Where can I download my past invoices?,billing
+Tax was added to my bill and I am exempt.,billing
+"My coupon expired before I could use it, can you extend it?",billing
+I was billed in dollars but I should pay in euros.,billing
+Please cancel auto-renewal so I am not charged again.,billing
+The amount on my receipt does not match what I paid.,billing
+I disputed a charge with my bank because nobody answered me.,billing
+The password reset email never arrived.,account_access
+I cannot log in to my account anymore.,account_access
+My account got locked after too many attempts.,account_access
+The reset link keeps expiring before I can use it.,account_access
+I forgot my username and need it recovered.,account_access
+I did not receive the verification code by text message.,account_access
+Two-factor authentication is not working on my new phone.,account_access
+Someone may have accessed my account without permission.,account_access
+I need to change the email address on my profile.,account_access
+It says my credentials are invalid but they are correct.,account_access
+How do I turn off two-step verification?,account_access
+My account was suspended and I do not know why.,account_access
+I cannot sign in with my Google account.,account_access
+Please delete my account and all my personal data.,account_access
+The confirmation email for my new registration is missing.,account_access
+I lost access to my recovery email address.,account_access
+Can you merge my two accounts into one?,account_access
+I keep getting logged out every few minutes.,account_access
+My teammate needs permission to open the shared workspace.,account_access
+The login page says my session has expired.,account_access
+I want to update my phone number for security codes.,account_access
+"I am unable to create a new password, it rejects every one.",account_access
+My login works on the website but not in the other portal.,account_access
+"Please unlock my profile, I entered the wrong PIN.",account_access
+I never got the invitation email to join the team.,account_access
+Can I change my display name and username?,account_access
+My authenticator app codes are always rejected.,account_access
+I need to reactivate my deactivated account.,account_access
+The sign up form says my email is already registered.,account_access
+How do I reset my security questions?,account_access
+The app crashes every time I upload a photo.,technical_support
+The page stays blank after I open the dashboard.,technical_support
+I get error 500 when I submit the form.,technical_support
+The mobile app freezes on the loading screen.,technical_support
+Notifications are not showing up on my phone.,technical_support
+The export to PDF button does nothing.,technical_support
+Search returns no results even for words I know exist.,technical_support
+The website is extremely slow today.,technical_support
+Videos stop playing after a few seconds.,technical_support
+The sync between my laptop and phone is broken.,technical_support
+My uploaded file shows as corrupted when I download it.,technical_support
+The app will not install on my tablet.,technical_support
+Dark mode makes all the text unreadable.,technical_support
+The chart widget shows wrong numbers after the update.,technical_support
+I see a timeout message whenever I save changes.,technical_support
+The integration with my calendar stopped working.,technical_support
+The camera feature does not open inside the app.,technical_support
+Buttons do not respond when I tap them on Android.,technical_support
+The API returns an empty response for valid requests.,technical_support
+My dashboard keeps refreshing in an endless loop.,technical_support
+The software update failed halfway and now it won't start.,technical_support
+Images are not loading on the home page.,technical_support
+The print preview is cut off at the edge.,technical_support
+Copy and paste does not work in the editor.,technical_support
+The app uses too much battery and gets hot.,technical_support
+I get a certificate warning when I open your site.,technical_support
+The offline mode loses my changes.,technical_support
+Drag and drop is broken in the latest version.,technical_support
+The app closes by itself when I rotate the screen.,technical_support
+Voice input is not recognizing anything.,technical_support
